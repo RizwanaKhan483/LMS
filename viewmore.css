@@ -1,0 +1,84 @@
+body{
+    background: radial-gradient(circle at top, #1a1f1f, #000000);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* TOP BAR */
+.top-bar{
+    height:80px;
+    background: #111;
+}
+
+/* LOGO */
+.logo img{
+    height: 50px;
+    width: auto;
+}
+
+/* CLOSE BUTTON */
+.close-btn{
+    font-size: 32px;
+    color: #111;
+    background: #111;
+    color: #000;
+    padding: 5px 15px;
+    border-radius: 50%;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* BOOK CARD */
+.book-card{
+    background:#0d0d0d;
+    border-radius: 10px;
+    width: 340px;
+    box-shadow: 0px 0px 25px rgba(0,0,0,0.8);
+}
+
+.book-card img{
+    border-radius: 6px;
+}
+
+/* BORROW BUTTON */
+.borrow-btn{
+    background: #ffc107;
+    color: #000;
+    font-weight: bold;
+    padding: 8px 25px;
+    border-radius: 6px;
+}
+
+/* TEXT */
+.main-title{
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;
+}
+
+.author-text span{
+    color: hotpink;
+}
+
+.description{
+    text-align: justify;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+/* ACCORDION */
+.custom-accordion{
+    background: none;
+    border: 1px solid #aaa;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.custom-btn{
+    background: transparent;
+    color: white;
+    padding: 20px;
+}
+
+.accordion-body{
+    background: #151515;
+    color: white;
+}

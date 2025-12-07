@@ -1,0 +1,93 @@
+/* TOP BAR */
+.top-bar {
+    width: 100%;
+    height: 80px;
+    background: #08080c;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+/* LOGO AREA - LEFT SIDE */
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.logo-area img {
+    height: 50px;
+    object-fit: contain;
+}
+ body{
+  background-color: black;
+}
+.history-logo{
+    background-color:gray;
+    
+}
+.title{
+    color: aliceblue;
+    text-align: center;
+}
+
+.book-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+    background-color:black;
+}
+
+.book-card {
+    width: 280px;
+    background-color:#111;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+   
+}
+
+.book-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.book-card h2 {
+    font-size: 20px;
+    margin-top: 10px;
+    color:white;
+}
+
+.book-card p {
+    font-size: 14px;
+    color: white;
+    margin: 10px 0;
+}
+
+.book-card a {
+    text-decoration: none;
+    color:black;
+    background: yellow;
+    padding: 8px 15px;
+    display: inline-block;
+    border-radius: 5px;
+    margin-top: 8px;
+}
+.btn {
+    text-decoration: none;
+    background: gold;
+    padding: 10px 25px;
+    border-radius: 3px;
+    font-weight: bold;
+    color: #000;
+}
+
+.book-card:hover {
+    transform: scale(1.05);
+}

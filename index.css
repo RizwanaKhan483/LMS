@@ -1,0 +1,248 @@
+body {
+    background-color:black;
+    color: white;
+    font-family: 'Cinzel', serif;
+}
+
+.navbar {
+    background: transparent;
+}
+.me-2{
+    margin-right: 100%;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #d1cfcf !important;
+}
+
+.logo-text {
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Main title */
+.main-title {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.sub-title {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Category icons */
+.category-box {
+    width: 110px;
+    height: 120px;
+    background: #111;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.category-box i {
+    font-size: 35px;
+    margin-bottom: 6px;
+}
+
+.category-box:hover {
+    background: #222;
+    transform: scale(1.08);
+}
+
+.section-heading {
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+body{
+    font-family:serif;
+    color:white;
+}
+body{
+    margin:0;
+    background:#000; /* page background */
+    font-family:serif;
+}
+
+/* Logo Design */
+.logo-section{
+    padding:25px 40px;
+}
+
+.logo-box{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-box img{
+    height:90px;        /* Logo size */
+    width:auto;
+    border-radius:10px; /* smooth rounded edges */
+}
+
+.logo-box h1{
+    font-size:40px;
+    color:yellow;      /* golden text like your theme */
+    text-transform:uppercase;
+    letter-spacing:3px;
+    margin:0;
+}
+
+.heading{
+    text-align:center;
+    padding:40px 0 20px;
+    color:white;
+    font-size:38px;
+    letter-spacing:2px;
+}
+
+.books-section{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+    padding:40px;
+}
+
+.book-card{
+    background:#111;
+    width:300px;
+    text-align:center;
+    padding-bottom:30px;
+    border-radius:4px;
+    overflow:hidden;
+}
+
+.book-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.book-card h2{
+    margin-top:20px;
+    font-size:22px;
+    text-transform:uppercase;
+    color:#f3c24b;
+}
+
+.book-card p{
+    margin:15px 20px;
+    line-height:1.6;
+    font-size:15px;
+}
+
+.book-card button{
+    margin-top:10px;
+    background:yellow;
+    border:none;
+    padding:10px 22px;
+    font-size:15px;
+    font-weight:600;
+    border-radius:4px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.book-card button:hover{
+    background:yellow;
+}
+
+
+/* Book images */
+.book-img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.book-img:hover {
+    transform: scale(1.05);
+}
+.footer{
+    background:#0b0e11;
+    padding:60px 50px 30px;
+    font-family:serif;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.footer-box{
+    width:23%;
+    min-width:200px;
+}
+
+.footer-box h2{
+    font-size:26px;
+    margin-bottom:20px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    color:white;
+}
+
+.footer-box ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer-box ul li{
+    margin-bottom:10px;
+}
+
+.footer-box ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+}
+
+.footer-box ul li a:hover{
+    color:white;
+    transition:0.3s;
+}
+
+.footer-box p{
+    line-height:1.6;
+    font-size:16px;
+}
+
+.footer-box i{
+    color:white;
+    margin-right:6px;
+}
+
+.social-icons a{
+    font-size:24px;
+    margin-right:12px;
+    color:white;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    color:white;
+}
+
+.copyright{
+    text-align:center;
+    margin-top:40px;
+    padding-top:15px;
+    font-size:14px;
+    border-top:1px solid #222;
+    color:#c9c9c9;
+}

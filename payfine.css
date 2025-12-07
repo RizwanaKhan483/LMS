@@ -1,0 +1,94 @@
+/* TOP BAR */
+.top-bar {
+    width: 100%;
+    height: 80px;
+    background: #08080c;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+/* LOGO AREA - LEFT SIDE */
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.logo-area img {
+    height: 50px;
+    object-fit: contain;
+}
+body {
+    margin: 0;
+    background: linear-gradient(180deg, #15191c, #000000);
+    color: white;
+    font-family: 'Times New Roman', serif;
+}
+
+/* TOP BAR */
+.top-bar {
+    height: 80px;
+    background: transparent;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+    font-size: 40px;
+    cursor: pointer;
+    color: black;
+    padding-right: 10px;
+}
+
+/* MAIN */
+.main-container {
+    height: calc(100vh - 80px);
+}
+
+/* CARD */
+.fine-card {
+    background: #1b1f22;
+    width: 400px;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+.fine-card h1 {
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.fine-card p {
+    font-size: 14px;
+    color: #cfcfcf;
+}
+
+.details {
+    margin-top: 25px;
+    text-align: left;
+    font-size: 16px;
+}
+
+/* PAY BUTTON */
+.btn-pay {
+    margin-top: 30px;
+    width: 100%;
+    background: #3e3a3a;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 17px;
+    border-radius: 8px;
+}
+
+.btn-pay:hover {
+    background: #4a4646;
+}

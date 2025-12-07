@@ -1,0 +1,89 @@
+body {
+    background: black;
+    color: white;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Times New Roman', serif;
+}
+
+/* ================= TOP BAR ================= */
+
+.top-bar {
+    background: #101010;
+    border-bottom: 1px solid #333;
+}
+
+.logo span {
+    font-size: 16px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* ================= LOGIN BOX ================= */
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 85vh;
+}
+
+.login-box {
+    background: black;
+    width: 450px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.4);
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 25px;
+    letter-spacing: 3px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+.form-control {
+    background: #111;
+    border: 1px solid #555;
+    color: white;
+    height: 45px;
+}
+
+.form-control:focus {
+    background: #111;
+    color: white;
+    box-shadow: none;
+    border-color: #999;
+}
+
+/* ================= TEXT LINKS ================= */
+
+a {
+    color: #ddd;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: lightblue;
+}
+
+/* ================= LOGIN BUTTON ================= */
+
+.login-btn {
+    background: gray;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background: #999;
+}
